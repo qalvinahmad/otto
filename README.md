@@ -1,0 +1,28 @@
+<p align="center"><img src="assets/icon.png" width="96" height="96" alt="Otto icon"></p>
+<h1 align="center">Otto</h1>
+<p align="center">Digital service book and workshop flow for motorbikes and cars.</p>
+
+<p align="center"><img src="assets/screen-1.png" width="300" alt="Garage"></p>
+
+> First stage with sample data. Service intervals and prices are examples, and the diagnosis has not been reviewed by a mechanic.
+
+## Features
+
+- Service due by distance or date, whichever comes first
+- Nothing is done or billed without customer approval
+- Symptom and OBD code guidance
+- Mechanic and workshop views
+
+## Screens
+
+<p align="center">
+<img src="assets/screen-2.png" width="250" alt="Service in progress">
+</p>
+
+## Stack
+
+Expo, React Native, React, TypeScript.
+
+## Source
+
+The code is in a private repository.
