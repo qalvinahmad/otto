@@ -6,6 +6,8 @@
 
 > First stage with sample data. Service intervals and prices are examples, and the diagnosis has not been reviewed by a mechanic.
 
+**[Live demo](https://otto-kappa-seven.vercel.app)**
+
 ## Features
 
 - Service due by distance or date, whichever comes first
