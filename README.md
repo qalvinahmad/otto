@@ -12,6 +12,7 @@
 - Nothing is done or billed without customer approval
 - Symptom and OBD code guidance
 - Mechanic and workshop views
+- Landing page in Indonesian and English
 
 ## Screens
 
@@ -22,6 +23,8 @@
 ## Stack
 
 Expo, React Native, React, TypeScript.
+
+Vehicle and scenery photos were made with AI and represent no brand.
 
 ## Source
 
