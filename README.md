@@ -13,6 +13,7 @@
 - Service due by distance or date, whichever comes first
 - Nothing is done or billed without customer approval
 - Symptom and OBD code guidance
+- Technician inspection in 11 steps: fluids, brakes, tyres, battery, lights, dash indicators and more, with readings, limits and sign-off
 - Mechanic and workshop views
 - Landing page in Indonesian and English
 
@@ -25,6 +26,8 @@
 ## Stack
 
 Expo, React Native, React, TypeScript.
+
+Inspection widgets are adapted from React Bits by David Haz (MIT + Commons Clause).
 
 Vehicle and scenery photos were made with AI and represent no brand.
 
